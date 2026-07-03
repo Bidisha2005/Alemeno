@@ -58,4 +58,4 @@ A production-ready backend system that processes financial transaction CSV files
 
 ```bash
 git clone https://github.com/Bidisha2005/Alemeno.git
-cd transaction-processor
+cd Mantra
