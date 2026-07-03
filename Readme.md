@@ -57,5 +57,5 @@ A production-ready backend system that processes financial transaction CSV files
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Bidisha2005/Alemeno.git
 cd transaction-processor
